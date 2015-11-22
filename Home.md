@@ -13,3 +13,7 @@ Here will be displayed the documentation of the project.
 ###Other Structure type used:
 - Aggregation (XML or AWT objects aggregate a model object)
 - MVC structure (For the GUI input)
+
+## Additional information
+
+To can see the final report for the project [here](https://github.com/anqitong/LangageDessinVectoriel/wiki/Rapport) (in French).
