@@ -54,7 +54,9 @@ En effet, le projet est organisé en packages avec notamment une séparation sel
 Il y a le package model, qui reprend le model des objets utilisé, comme les différentes figures utilisés par toutes les interprétations de langage.
 Enfin, il y a le package “output” qui comprend toutes les interprétations des commandes utilisateurs. Il les interprète pour en sortir une image, soir visuelle, soir en svg, ou plus si un nouveau package respectant les interfaces y est inséré.
 
-
+L’implémentation de l’interface graphique suit également ce principe de MVC. En effet, la classe GUI.java représente la vue car elle regroupe tous les éléments graphique tels que JButton, JLabel, JTextField, JPanel … etc. Cette classe agrège les classes modèle : les classes héritant de Shape comme Circle, Ellipse, Line, Polygon, Polyline, Rectangle, Text. 
+Les contrôleurs des éléments graphiques sont impélmentés dans un package séparé : controller/guiController. Par exemple, chaque JRadioButton a son propre contrôleur. 
+Ainsi, la séparation Modèle Vue Contrôleur est appliqué dans la réalisation de l’interface graphique.
 
 ##Principes modulaires: 
 
