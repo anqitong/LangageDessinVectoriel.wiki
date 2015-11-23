@@ -16,4 +16,4 @@ Here will be displayed the documentation of the project.
 
 ## Additional information
 
-To can see the final report for the project [here](https://github.com/anqitong/LangageDessinVectoriel/wiki/Rapport) (in French).
+You can see the final report for the project [here](https://github.com/anqitong/LangageDessinVectoriel/wiki/Rapport) (in French).
